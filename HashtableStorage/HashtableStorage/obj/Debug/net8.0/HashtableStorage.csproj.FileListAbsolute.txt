@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\bin\Debug\net8.0\HashtableStorage.exe
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\bin\Debug\net8.0\HashtableStorage.deps.json
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\bin\Debug\net8.0\HashtableStorage.runtimeconfig.json
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\bin\Debug\net8.0\HashtableStorage.dll
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\bin\Debug\net8.0\HashtableStorage.pdb
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.AssemblyInfo.cs
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.dll
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\refint\HashtableStorage.dll
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.pdb
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\HashtableStorage.genruntimeconfig.cache
+C:\Users\lab_services_student\Downloads\HashtableStorage\HashtableStorage\obj\Debug\net8.0\ref\HashtableStorage.dll
